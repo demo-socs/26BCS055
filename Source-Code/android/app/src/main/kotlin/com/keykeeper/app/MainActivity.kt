@@ -1,4 +1,4 @@
-package com.example.rainwater_calculator
+package com.keykeeper.app
 
 import io.flutter.embedding.android.FlutterActivity
 
